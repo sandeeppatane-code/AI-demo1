@@ -1,2 +1,2 @@
 # AI-demo1
-AI related information
+AI related information with RAG and latest OKF.
